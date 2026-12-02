@@ -1,0 +1,4 @@
+# Python 3.9+
+__pycache__/
+*.py[cod]
+*.tmp
